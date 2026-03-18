@@ -1,0 +1,1 @@
+I'd like you to write a Python program that shows three waveforms in time domain and frequency domain. The waveforms are: sine, square, and sawtooth waves. Use FFT , and show at least four cycles in the time domain.
